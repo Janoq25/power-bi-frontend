@@ -75,7 +75,11 @@ export default function GridCanvas() {
             >
                 {widgets.map((widget) => (
                     <div key={widget.id} className="grid-item">
-                        <DashboardWidget id={widget.id} title={widget.title} />
+                        <DashboardWidget
+                            id={widget.id}
+                            title={widget.title}
+                            type={widget.chartType}
+                        />
                     </div>
                 ))}
             </Responsive>
